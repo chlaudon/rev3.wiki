@@ -1,0 +1,6 @@
+# Docker/K8 Installation
+
+* Install kubernetes: `brew install minikube`
+* Install docker desktop to have some UI: https://docs.docker.com/desktop/install/mac-install/
+* It may be easier to just go with `brew install docker`
+* Start K8: `minikube start --driver=docker`
